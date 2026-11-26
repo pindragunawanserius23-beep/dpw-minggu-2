@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katalog Produk UMKM</title>
+  <style>
+    .skip {
+      position: absolute;
+      top: -40px;
+      left: 0;
+      background: #005fcc;
+      color: white;
+      padding: 10px;
+      z-index: 1000;
+    }
+    .skip:focus {
+      top: 0;
+    }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+    th { background: #f0f0f0; }
+    label { display: block; margin-top: 10px; }
+    input, textarea { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+    button { margin-top: 12px; padding: 10px 20px; background: #005fcc; color: white; border: none; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip">Lewati ke konten utama</a>
+
+  <header>
+    <h1>Katalog Produk UMKM</h1>
+    <p>Disusun oleh: Pindra Gunawan</p>
+    <nav>
+      <a href="index.html">Beranda</a> |
+      <a href="katalog.html">Katalog</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section>
+      <h2>Daftar Produk</h2>
+      <p>Berikut produk-produk unggulan yang kami tawarkan.</p>
+
+      <h3>1. Keripik Pangsit Rasa Pedas</h3>
+      <img src="gambar/p1.jpg" alt="Keripik Pangsit rasa pedas kemasan 100 gram">
+      <p>Keripik pangsit renyah dengan bumbu pedas gurih, kemasan praktis 100 gram.</p>
+
+      <h3>2. Keripik Pangsit Rasa Original</h3>
+      <img src="gambar/p2.jpg" alt="Keripik Pangsit rasa asli gurih kemasan 100 gram">
+      <p>Keripik pangsit rasa asli, gurih dan renyah tanpa rasa berlebih.</p>
+
+      <h3>3. Keripik Singkong Balado</h3>
+      <img src="gambar/p3.jpg" alt="Keripik Singkong balado pedas manis kemasan 150 gram">
+      <p>Keripik singkong tipis renyah dengan bumbu balado pedas manis khas.</p>
+
+      <h3>4. Kue Lapis Khas Kalimantan</h3>
+      <img src="gambar/p4.jpg" alt="Kue Lapis khas Kalimantan manis kenyal">
+      <p>Kue lapis tradisional yang kenyal, manis, dan dibuat secara higienis.</p>
+
+      <h3>5. Kerupuk Ikan Tenggiri</h3>
+      <img src="gambar/p5.jpg" alt="Kerupuk Ikan Tenggiri asli dari Kalimantan Barat">
+      <p>Kerupuk dari ikan tenggiri segar, renyah dan kaya rasa.</p>
+    </section>
+
+    <section>
+      <h2>Tabel Data Produk</h2>
+      <table>
+        <tr>
+          <th>No.</th>
+          <th>Nama Produk</th>
+          <th>Kategori</th>
+          <th>Harga</th>
+          <th>Status</th>
+        </tr>
+        <tr>
+          <td>1</td>
+          <td>Keripik Pangsit Pedas</td>
+          <td>Camilan</td>
+          <td>Rp10.000</td>
+          <td>Tersedia</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>Keripik Pangsit Original</td>
+          <td>Camilan</td>
+          <td>Rp10.000</td>
+          <td>Tersedia</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Keripik Singkong Balado</td>
+          <td>Camilan</td>
+          <td>Rp12.000</td>
+          <td>Tersedia</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Kue Lapis Khas</td>
+          <td>Kue Tradisional</td>
+          <td>Rp15.000</td>
+          <td>Terbatas</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Kerupuk Ikan Tenggiri</td>
+          <td>Kerupuk</td>
+          <td>Rp18.000</td>
+          <td>Tersedia</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Hubungi Kami</h2>
+      <form>
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" name="nama" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="pesan">Pesan / Pesanan:</label>
+        <textarea id="pesan" name="pesan" required rows="4"></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Informasi Katalog</h2>
+      <p>Katalog ini dibuat sebagai contoh penerapan HTML5 semantic markup, penggunaan gambar dengan atribut alt, tabel data tabular, serta struktur halaman yang memperhatikan aksesibilitas.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pindra Gunawan</p>
+  </footer>
+</body>
+</html>
